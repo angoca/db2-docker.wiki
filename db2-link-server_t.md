@@ -1,0 +1,17 @@
+This page contains a valid link (URL) to download DB2 Express-C from the Docker. The Dockerfiles retrieve this page, and reads the last line for a valid link. You should modify this page if the script are not working because of an invalid link.
+
+The link can be obtained from the IBM site:
+
+ * http://www.ibm.com/software/data/db2/express-c/download.html
+
+In that page, you select Linux 64:
+
+![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download1.PNG)
+
+You follow the steps to download DB2, and in the last page instead of clicking on `Download now`, you do a right click and copy the URL.
+
+![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download2.PNG)
+
+Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article.
+
+https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/db2_v105/expc/Xa.2/Xb.aA_60_-i75Mw0ldR_QfA9K_pw_YlX-oZ2h6ZjNRX9Q/Xc.db2_v105/expc/v10.5_linuxx64_expc.tar.gz/Xd./Xf.LPr.D1vk/Xg.7899496/Xi.swg-db2expressc/XY.regsrvs/XZ.I5XrLWTtX5zSXYRxegz55thl9F4/v10.5_linuxx64_expc.tar.gz
