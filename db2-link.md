@@ -1,4 +1,6 @@
-This page contains a valid link (URL) to download DB2 Express-C. The link can be obtained from the IBM site:
+This page contains a valid link (URL) to download DB2 Express-C from the Docker. The Dockerfiles retrieve this page, and reads the last line for a valid link. You should modify this page if the script are not working because of an invalid link.
+
+The link can be obtained from the IBM site:
 
  * http://www.ibm.com/software/data/db2/express-c/download.html
 
