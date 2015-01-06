@@ -6,7 +6,7 @@ In that page, you select Linux 64:
 
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download1.PNG)
 
-You follow the steps to download DB2, and in the last page instead of clicking on `Download it`, you do a right click and copy the URL.
+You follow the steps to download DB2, and in the last page instead of clicking on `Download now`, you do a right click and copy the URL.
 
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download2.PNG)
 
