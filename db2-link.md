@@ -1,6 +1,6 @@
 This page contains a valid link (URL) to download DB2 Express-C. The link can be obtained from the IBM site:
 
- * http://www-01.ibm.com/software/data/db2/express-c/download.html
+ * http://www.ibm.com/software/data/db2/express-c/download.html
 
 In that page, you select Linux 64:
 
