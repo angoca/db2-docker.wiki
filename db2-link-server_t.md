@@ -1,17 +1,13 @@
-This page contains a valid link (URL) to download DB2 Express-C from the Docker. The Dockerfiles retrieve this page, and reads the last line for a valid link. You should modify this page if the script are not working because of an invalid link.
+This page contains a valid link (URL) to download DB2 Enterprise Server Trial from the Docker. The Dockerfiles retrieve this page, and reads the last line for a valid link. You should modify this page if the script are not working because of an invalid link.
 
 The link can be obtained from the IBM site:
 
- * http://www.ibm.com/software/data/db2/express-c/download.html
+ * http://www.ibm.com/support/fixcentral/swg/quickorder?parent=ibm%7EInformation%2BManagement&product=ibm/Information+Management/DB2&release=10.5.*&platform=Linux+64-bit,x86_64&function=fixId&fixids=DB2-linuxx64-server_t-10.5.0.5-FP005&includeRequisites=1&includeSupersedes=0&downloadMethod=http&source=fc
 
-In that page, you select Linux 64:
+In that page, you just right click on the file and you copy the link.
 
-![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download1.PNG)
-
-You follow the steps to download DB2, and in the last page instead of clicking on `Download now`, you do a right click and copy the URL.
-
-![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download2.PNG)
+![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download3.PNG)
 
 Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article.
 
-https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/db2_v105/expc/Xa.2/Xb.aA_60_-i75Mw0ldR_QfA9K_pw_YlX-oZ2h6ZjNRX9Q/Xc.db2_v105/expc/v10.5_linuxx64_expc.tar.gz/Xd./Xf.LPr.D1vk/Xg.7899496/Xi.swg-db2expressc/XY.regsrvs/XZ.I5XrLWTtX5zSXYRxegz55thl9F4/v10.5_linuxx64_expc.tar.gz
+https://delivery04.dhe.ibm.com/sdfdl/v2/sar/CM/IM/04yrx/0/Xa.2/Xb.jusyLTSp44S0MSMivOWUrTux8-l-jqXtLYM-YYo4NjlJSASJVtJubyQcxvM/Xc.CM/IM/04yrx/0/v10.5fp5_linuxx64_server_t.tar.gz/Xd./Xf.LPR.D1vk/Xg.7918414/Xi.habanero/XY.habanero/XZ.jH9lOetem2Ee5bwgxut2OPretw8/v10.5fp5_linuxx64_server_t.tar.gz
