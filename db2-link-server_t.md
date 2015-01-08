@@ -8,6 +8,6 @@ In that page, you just right click on the file and you copy the link.
 
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download3.PNG)
 
-Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article.
+Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article (No blank lines after the link).
 
 https://delivery04.dhe.ibm.com/sdfdl/v2/sar/CM/IM/04yrx/0/Xa.2/Xb.jusyLTSp44S0MSMivOWUrTux8-l-jqXtLYM-YYo4NjlJSASJVtJubyQcxvM/Xc.CM/IM/04yrx/0/v10.5fp5_linuxx64_server_t.tar.gz/Xd./Xf.LPR.D1vk/Xg.7918414/Xi.habanero/XY.habanero/XZ.jH9lOetem2Ee5bwgxut2OPretw8/v10.5fp5_linuxx64_server_t.tar.gz
