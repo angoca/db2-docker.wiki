@@ -10,4 +10,4 @@ In that page, you just right click on the file and you copy the link.
 
 Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article (No blank lines after the link).
 
-https://delivery04.dhe.ibm.com/sdfdl/v2/sar/CM/IM/04yrx/0/Xa.2/Xb.jusyLTSp44S0MebTv2efwLu7rvOHmwFKVrnss111g5653VRQEi-OPFpRUFU/Xc.CM/IM/04yrx/0/v10.5fp5_linuxx64_server_t.tar.gz/Xd./Xf.LPR.D1vk/Xg.7937965/Xi.habanero/XY.habanero/XZ.ItN48rRna79uDlTnQqoiZVc2h8w/v10.5fp5_linuxx64_server_t.tar.gz
+http://localhost:8080/v10.5_linuxx64_expc.tar.gz
