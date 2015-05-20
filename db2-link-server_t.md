@@ -1,4 +1,4 @@
-This page contains a valid link (URL) to download DB2 Enterprise Server Trial from the Docker. The Dockerfiles retrieve this page, and reads the last line for a valid link. You should modify this page if the script are not working because of an invalid link.
+This page contains a valid link (URL) to download DB2 Enterprise Server Trial from the Docker. The Dockerfile retrieves this page, and reads the last line for a valid link. You should modify this page if the script is not working because of an invalid link.
 
 The link can be obtained from the IBM site:
 
@@ -8,6 +8,6 @@ In that page, you just right click on the file and you copy the link.
 
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download3.PNG)
 
-Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article (No blank lines after the link).
+Finally, you should edit this Wiki and replace the following link with the one you obtained from IBM. Remember that the link should be the last line of this article (No blank lines after the link).
 
 https://delivery04.dhe.ibm.com/sdfdl/v2/sar/CM/IM/04yrx/0/Xa.2/Xb.jusyLTSp44S04h7_f5W53Y04GCOmc4b-e_xmP1dBe5WrGuFHSmKDJiF0ij8/Xc.CM/IM/04yrx/0/v10.5fp5_linuxx64_server_t.tar.gz/Xd./Xf.LPR.D1vk/Xg.8111274/Xi.habanero/XY.habanero/XZ.kMvqccrTEbkVD3l4QlVeGCd9x_8/v10.5fp5_linuxx64_server_t.tar.gz
