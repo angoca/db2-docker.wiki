@@ -8,6 +8,8 @@ In that page, you just right click on the file and you copy the link.
 
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download3.PNG)
 
+(The image above could be different, the fixpack could be more recent or the webpage could have changed.)
+
 Finally, you should edit this Wiki and replace the following link with the one you obtained from IBM. Remember that the link should be the last line of this article (No blank lines after the link).
 
 https://delivery04.dhe.ibm.com/sdfdl/v2/sar/CM/IM/05uha/2/Xa.2/Xb.jusyLTSp44S02bYxNDZwl7DeKc5SfQtNJttuq_-E7-q3wWdtbzh2Xmt3jmQ/Xc.CM/IM/05uha/2/v10.5fp7_linuxx64_server_t.tar.gz/Xd./Xf.LPR.D1vk/Xg.8614389/Xi.habanero/XY.habanero/XZ.fIkFL5FKT_ZlI2eIWhwrfEuKYlE/v10.5fp7_linuxx64_server_t.tar.gz
