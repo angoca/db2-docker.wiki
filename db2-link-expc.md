@@ -8,6 +8,8 @@ In that page, you select Linux 64:
 
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download1.PNG)
 
+(The image above could be different, IBM changes the website regularly.)
+
 You follow the steps to download DB2, and in the last page instead of clicking on `Download now`, you do a right click and copy the URL.
 
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download2.PNG)
