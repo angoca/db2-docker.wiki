@@ -16,4 +16,4 @@ You follow the steps to download DB2, and in the last page instead of clicking o
 
 Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article.
 
-https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/db2_v105/expc/Xa.2/Xb.aA_60_-i7wmrzaZakaVaT2GhaW1wehbo34ucss38Cl4/Xc.db2_v105/expc/v10.5_linuxx64_expc.tar.gz/Xd./Xf.LPr.D1vk/Xg.8614162/Xi.swg-db2expressc/XY.regsrvs/XZ.NyVXBD3lWZBckPzRshgVD39Uh84/v10.5_linuxx64_expc.tar.gz
+https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/db2_v105/expc/Xa.2/Xb.aA_60_-i7wmr0abD6q7JNUFPeoiSn7zgzyYXmWJreGQ/Xc.db2_v105/expc/v10.5_linuxx64_expc.tar.gz/Xd./Xf.LPr.D1vk/Xg.8617079/Xi.swg-db2expressc/XY.regsrvs/XZ.7jtpt12M2W6ZGKGdZAQuVvr60dM/v10.5_linuxx64_expc.tar.gz
