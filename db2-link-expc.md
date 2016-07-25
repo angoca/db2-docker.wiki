@@ -15,3 +15,4 @@ You follow the steps to download DB2, and in the last page instead of clicking o
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download2.PNG)
 
 Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article.
+
