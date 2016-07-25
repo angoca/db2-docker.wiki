@@ -15,5 +15,3 @@ You follow the steps to download DB2, and in the last page instead of clicking o
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download2.PNG)
 
 Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article.
-
-https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/Express-C/DB2ExpressC11/Xa.2/Xb.aA_60_-i7wleXeXpZcj2xbMEGujOqUC6STM0MftEQro/Xc.Express-C/DB2ExpressC11/v11.1_linuxx64_expc.tar.gz/Xd./Xf.LPr.D1vk/Xg.8715643/Xi.swg-db2expressc/XY.regsrvs/XZ.qauCnlvjEiW3qfIAG40QHQDnLcQ/v11.1_linuxx64_expc.tar.gz
