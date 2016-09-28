@@ -10,10 +10,10 @@ In that page, you select Linux 64:
 
 (The image above could be different, IBM changes the website regularly.)
 
-You follow the steps to download DB2. Make sure to select "Download with http" tab, and instead of clicking on `Download now`, you do a right click in that link and copy the URL.
+You follow the steps to download DB2. Make sure to select "Download with http" tab if available. Finally, instead of clicking on `Download now`, you do a right click in that link and copy the URL.
 
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download2.PNG)
 
 Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article.
 
-https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/db2_v105/expc/Xa.2/Xb.aA_60_-i7wlbLvuw0arwp0lsdmRj_qe-7N_LlhzH8WU/Xc.db2_v105/expc/v10.5_linuxx64_expc.tar.gz/Xd./Xf.LPr.D1vk/Xg.8622320/Xi.swg-db2expressc/XY.regsrvs/XZ.nMQsAW4MReFxd-3_hxkUMz7JL3k/v10.5_linuxx64_expc.tar.gz
+https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/Express-C/DB2ExpressC11/Xa.2/Xb.aA_60_-i7wn_CH7-TEO66rA1kRMNt9uzWFl5xO7nUDM/Xc.Express-C/DB2ExpressC11/v11.1_linuxx64_expc.tar.gz/Xd./Xf.LPr.D1vk/Xg.8809378/Xi.swg-db2expressc/XY.regsrvs/XZ.hcFmNg7emkD17VXKh5oXmmVLsu4/v11.1_linuxx64_expc.tar.gz
