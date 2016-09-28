@@ -1,4 +1,4 @@
-This page contains a valid link (URL) to download DB2 Express-C from the Docker. The Dockerfiles retrieve this page, and read the last line for a valid link. You should modify this page if the scripts are not working because of an invalid link.
+This page contains a valid link (URL) to download DB2 Express-C from the Docker container. The Dockerfiles retrieve this page, and read the last line for a valid link. You should modify this page if the scripts are not working because of an invalid link.
 
 The link can be obtained from the IBM site:
 
@@ -10,7 +10,7 @@ In that page, you select Linux 64:
 
 (The image above could be different, IBM changes the website regularly.)
 
-You follow the steps to download DB2, and in the last page instead of clicking on `Download now`, you do a right click and copy the URL.
+You follow the steps to download DB2. Make sure to select "Download with http" tab, and instead of clicking on `Download now`, you do a right click in that link and copy the URL.
 
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download2.PNG)
 
