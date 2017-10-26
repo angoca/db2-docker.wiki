@@ -16,4 +16,4 @@ You follow the steps to download DB2. Make sure to select "Download with http" t
 
 Finally, you edit this Wiki and replace the following link with the one you generated. Remember that the link should be the last line of this article.
 
-https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/Express-C/DB2ExpressC11/Xa.2/Xb.aA_60_-i7wm9PDutWi4vGCK6i9QgGujfi5UTwfQkGw4/Xc.Express-C/DB2ExpressC11/v11.1_linuxx64_expc.tar.gz/Xd./Xf.LPr.D1vk/Xg.8963804/Xi.swg-db2expressc/XY.regsrvs/XZ.npe5qhV8lHCZSG0Dqo3eG4jZk9c/v11.1_linuxx64_expc.tar.gz
+https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/Express-C/DB2ExpressC11/Xa.2/Xb.aA_60_-i79izWF3l72VjbaHqXuXprs2mQGrIJqO2STM/Xc.Express-C/DB2ExpressC11/v11.1_linuxx64_expc.tar.gz/Xd./Xf.LPr.D1vk/Xg.9374732/Xi.swg-db2expressc/XY.regsrvs/XZ.L-EWGfA3CwAWZI2-WYiv0aZ1_sY/v11.1_linuxx64_expc.tar.gz
