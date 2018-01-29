@@ -3,6 +3,7 @@ This page contains a valid link (URL) to download DB2 Express-C from the Docker 
 The link can be obtained from the IBM site:
 
  * http://www.ibm.com/software/data/db2/express-c/download.html
+ * https://www.ibm.com/developerworks/downloads/im/db2express/
 
 In that page, you select Linux 64:
 
