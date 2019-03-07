@@ -1,3 +1,1 @@
-Welcome to the db2-docker wiki!
-
-This Wiki contains the instructions to put a valid link to download DB2 from IBM.
+https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/db2_v111/Xa.2/Xb.XXa1DxLQqb7gTJ6QKzExrZaxBIkU5K4PwX5nXVQ5io8/Xc.db2_v111/v11.1_linuxx64_server_t.tar.gz/Xd./Xf.LPr.D1vk/Xg.10089797/Xi.swg-dm-db2trial/XY.regsrvs/XZ.zM2VAPV5_rHD53u0MnUS8Lskwss/v11.1_linuxx64_server_t.tar.gz
