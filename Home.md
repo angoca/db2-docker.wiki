@@ -1,1 +1,1 @@
-https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/db2_v111/Xa.2/Xb.XXa1DxLQqb7gTJ6QKzExrZaxBIkU5K4PwX5nXVQ5io8/Xc.db2_v111/v11.1_linuxx64_server_t.tar.gz/Xd./Xf.LPr.D1vk/Xg.10089797/Xi.swg-dm-db2trial/XY.regsrvs/XZ.zM2VAPV5_rHD53u0MnUS8Lskwss/v11.1_linuxx64_server_t.tar.gz
+https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/db2_v111_devc/Xa.2/Xb.MmcrqOJZXZWu11daXcftINDvzap8fejUs_QMtN72DuM/Xc.db2_v111_devc/v11.1_linuxx64_dec.tar.gz/Xd./Xf.LPr.D1vk/Xg.10167453/Xi.mrs-db2devcdbsrv/XY.regsrvs/XZ.nkgQFpTb7i2tPJhOF6W0_4sMxqA/v11.1_linuxx64_dec.tar.gz
