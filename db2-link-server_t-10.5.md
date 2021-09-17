@@ -12,4 +12,4 @@ In that page, you just right click on the file and you copy the link.
 
 Finally, you should edit this Wiki and replace the following link with the one you obtained from IBM. Remember that the link should be the last line of this article (No blank lines after the link).
 
-https://iwm.dhe.ibm.com/sdfdl/v2/regs2/db2pmopn/db2_v111/Xa.2/Xb.XXa1DxLQqb7gTJ6QKzExrZaxBIkU5K4PwX5nXVQ5io8/Xc.db2_v111/v11.1_linuxx64_server_t.tar.gz/Xd./Xf.LPr.D1vk/Xg.10089797/Xi.swg-dm-db2trial/XY.regsrvs/XZ.zM2VAPV5_rHD53u0MnUS8Lskwss/v11.1_linuxx64_server_t.tar.gz
+https://ak-delivery04-mul.dhe.ibm.com/sdfdl/v2/sar/CM/IM/06fdo/0/Xa.2/Xb.jusyLTSp44S049xHSk0YxvaHuK4xI3TMh-C3CQqq1LI7NzQvNDdXbIKZATM/Xc.CM/IM/06fdo/0/v10.5fp8_linuxx64_server_t.tar.gz/Xd./Xf.LPR.D1vk/Xg.11424234/Xi.habanero/XY.habanero/XZ.3vk6_rPoJ0FuhFsTucvtUh2ABCkdWhcI/v10.5fp8_linuxx64_server_t.tar.gz
